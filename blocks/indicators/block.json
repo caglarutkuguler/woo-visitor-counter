@@ -1,0 +1,17 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "meg-visitor-counter/indicators",
+	"version": "1.0.0",
+	"title": "Live product figures",
+	"category": "woocommerce",
+	"icon": "visibility",
+	"description": "Real recent visitors, units sold and shopping carts of a product. Shows nothing below the thresholds.",
+	"textdomain": "meg-visitor-counter",
+	"usesContext": [ "postId" ],
+	"attributes": {
+		"productId": { "type": "number", "default": 0 }
+	},
+	"supports": { "html": false, "spacing": { "margin": true, "padding": true }, "color": { "text": true, "background": true } },
+	"editorScript": "megv-vc-editor"
+}

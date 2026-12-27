@@ -1,0 +1,408 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: MEG Live Visitor Counter for WooCommerce 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/meg-visitor-counter\n"
+"POT-Creation-Date: 2026-12-27T04:23:36+03:00\n"
+"PO-Revision-Date: 2026-12-27 01:40+0000\n"
+"Last-Translator: MEG Venture\n"
+"Language-Team: nl_NL\n"
+"Language: nl_NL\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Domain: meg-visitor-counter\n"
+"X-Generator: WP-CLI 2.12.0\n"
+
+#. Plugin Name of the plugin
+#: meg-visitor-counter.php
+msgid "MEG Live Visitor Counter for WooCommerce"
+msgstr ""
+
+#. Description of the plugin
+#: meg-visitor-counter.php
+msgid ""
+"Shows real figures on product pages: recent visitors, units sold and shopping"
+" carts. No invented numbers, no tracking cookie, works with page caches."
+msgstr ""
+"Toont echte cijfers op productpagina's: recente bezoekers, verkochte stuks en"
+" winkelwagens. Geen verzonnen getallen, geen trackingcookie, werkt met "
+"paginacaches."
+
+#. Author of the plugin
+#: meg-visitor-counter.php
+msgid "MEG Venture"
+msgstr ""
+
+#. Author URI of the plugin
+#: meg-visitor-counter.php
+msgid "https://megventure.com"
+msgstr ""
+
+#. translators: %s: number of visitors.
+#: includes/class-endpoint.php:221
+#, php-format
+msgid "%s visitor viewed this in the last 15 minutes"
+msgid_plural "%s visitors viewed this in the last 15 minutes"
+msgstr[0] "%s bezoeker heeft dit product in de afgelopen 15 minuten bekeken"
+msgstr[1] "%s bezoekers hebben dit product in de afgelopen 15 minuten bekeken"
+
+#. translators: %s: number of visitors.
+#: includes/class-endpoint.php:224
+#, php-format
+msgid "%s visitor viewed this in the last 60 minutes"
+msgid_plural "%s visitors viewed this in the last 60 minutes"
+msgstr[0] "%s bezoeker heeft dit product in de afgelopen 60 minuten bekeken"
+msgstr[1] "%s bezoekers hebben dit product in de afgelopen 60 minuten bekeken"
+
+#. translators: %s: number of visitors.
+#: includes/class-endpoint.php:227
+#, php-format
+msgid "%s visitor viewed this in the last 30 minutes"
+msgid_plural "%s visitors viewed this in the last 30 minutes"
+msgstr[0] "%s bezoeker heeft dit product in de afgelopen 30 minuten bekeken"
+msgstr[1] "%s bezoekers hebben dit product in de afgelopen 30 minuten bekeken"
+
+#. translators: %s: number of visitors.
+#: includes/class-endpoint.php:232
+#, php-format
+msgid "%s visitor in the store in the last 15 minutes"
+msgid_plural "%s visitors in the store in the last 15 minutes"
+msgstr[0] "%s bezoeker in de winkel in de afgelopen 15 minuten"
+msgstr[1] "%s bezoekers in de winkel in de afgelopen 15 minuten"
+
+#. translators: %s: number of visitors.
+#: includes/class-endpoint.php:235
+#, php-format
+msgid "%s visitor in the store in the last 60 minutes"
+msgid_plural "%s visitors in the store in the last 60 minutes"
+msgstr[0] "%s bezoeker in de winkel in de afgelopen 60 minuten"
+msgstr[1] "%s bezoekers in de winkel in de afgelopen 60 minuten"
+
+#. translators: %s: number of visitors.
+#: includes/class-endpoint.php:238
+#, php-format
+msgid "%s visitor in the store in the last 30 minutes"
+msgid_plural "%s visitors in the store in the last 30 minutes"
+msgstr[0] "%s bezoeker in de winkel in de afgelopen 30 minuten"
+msgstr[1] "%s bezoekers in de winkel in de afgelopen 30 minuten"
+
+#. translators: %s: number of visits.
+#: includes/class-endpoint.php:242
+#, php-format
+msgid "%s visit to this store"
+msgid_plural "%s visits to this store"
+msgstr[0] "%s bezoek aan deze winkel"
+msgstr[1] "%s bezoeken aan deze winkel"
+
+#. translators: %s: number of units.
+#: includes/class-endpoint.php:246
+#, php-format
+msgid "%s sold in the last 7 days"
+msgid_plural "%s sold in the last 7 days"
+msgstr[0] "%s stuk verkocht in de afgelopen 7 dagen"
+msgstr[1] "%s stuks verkocht in de afgelopen 7 dagen"
+
+#. translators: %s: number of units.
+#: includes/class-endpoint.php:249
+#, php-format
+msgid "%s sold in the last 30 days"
+msgid_plural "%s sold in the last 30 days"
+msgstr[0] "%s stuk verkocht in de afgelopen 30 dagen"
+msgstr[1] "%s stuks verkocht in de afgelopen 30 dagen"
+
+#. translators: %s: number of units.
+#: includes/class-endpoint.php:252
+#, php-format
+msgid "%s sold in the last 24 hours"
+msgid_plural "%s sold in the last 24 hours"
+msgstr[0] "%s stuk verkocht in de afgelopen 24 uur"
+msgstr[1] "%s stuks verkocht in de afgelopen 24 uur"
+
+#. translators: %s: number of shopping carts.
+#: includes/class-endpoint.php:256
+#, php-format
+msgid "Currently in %s shopping cart"
+msgid_plural "Currently in %s shopping carts"
+msgstr[0] "Momenteel in %s winkelwagen"
+msgstr[1] "Momenteel in %s winkelwagens"
+
+#. translators: %s: units in stock.
+#: includes/class-endpoint.php:259
+#, php-format
+msgid "Only %s left in stock"
+msgid_plural "Only %s left in stock"
+msgstr[0] "Nog maar %s op voorraad"
+msgstr[1] "Nog maar %s op voorraad"
+
+#: includes/class-privacy.php:40 includes/class-privacy.php:55
+#: includes/class-privacy.php:97
+msgid "Shopping cart counting"
+msgstr "Tellen van winkelwagens"
+
+#: includes/class-privacy.php:101 blocks/indicators/editor.js:17
+msgid "Product"
+msgstr "Product"
+
+#: includes/class-privacy.php:105
+msgid "Last cart change"
+msgstr "Laatste wijziging winkelwagen"
+
+#: includes/class-sales.php:46
+msgid "Every ten minutes"
+msgstr "Elke tien minuten"
+
+#: includes/class-settings.php:132 includes/class-settings.php:153
+msgid "Live visitor counter"
+msgstr "Live bezoekersteller"
+
+#: includes/class-settings.php:149
+msgid ""
+"Every figure is counted from real visits, orders and carts. A figure below "
+"its threshold is hidden; it is never rounded up, padded or invented."
+msgstr ""
+"Elk cijfer wordt geteld op basis van echte bezoeken, bestellingen en "
+"winkelwagens. Een cijfer onder de drempel blijft verborgen; het wordt nooit "
+"naar boven afgerond, opgehoogd of verzonnen."
+
+#: includes/class-settings.php:158
+msgid "Recent visitors"
+msgstr "Recente bezoekers"
+
+#: includes/class-settings.php:158
+msgid "Show how many visitors opened the product recently"
+msgstr "Tonen hoeveel bezoekers het product recent hebben geopend"
+
+#: includes/class-settings.php:161
+msgid "Visitor time window"
+msgstr "Tijdvenster bezoekers"
+
+#: includes/class-settings.php:163
+msgid "15 minutes"
+msgstr "15 minuten"
+
+#: includes/class-settings.php:164
+msgid "30 minutes"
+msgstr "30 minuten"
+
+#: includes/class-settings.php:165
+msgid "60 minutes"
+msgstr "60 minuten"
+
+#: includes/class-settings.php:168
+msgid "Show visitors from"
+msgstr "Bezoekers tonen vanaf"
+
+#: includes/class-settings.php:168
+msgid ""
+"Hidden while the real number is lower. The number includes the person reading"
+" the page."
+msgstr ""
+"Verborgen zolang het echte getal lager is. Het getal omvat de persoon die de "
+"pagina leest."
+
+#: includes/class-settings.php:169
+msgid "Units sold"
+msgstr "Verkochte stuks"
+
+#: includes/class-settings.php:169
+msgid ""
+"Show how many units were sold recently (paid orders, returned units removed)"
+msgstr ""
+"Tonen hoeveel stuks er recent zijn verkocht (betaalde bestellingen, "
+"geretourneerde stuks afgetrokken)"
+
+#: includes/class-settings.php:172
+msgid "Sales period"
+msgstr "Verkoopperiode"
+
+#: includes/class-settings.php:174 includes/class-settings.php:187
+msgid "24 hours"
+msgstr "24 uur"
+
+#: includes/class-settings.php:175
+msgid "7 days"
+msgstr "7 dagen"
+
+#: includes/class-settings.php:176
+msgid "30 days"
+msgstr "30 dagen"
+
+#: includes/class-settings.php:179
+msgid "Show sales from"
+msgstr "Verkopen tonen vanaf"
+
+#: includes/class-settings.php:179 includes/class-settings.php:191
+msgid "Hidden while the real number is lower."
+msgstr "Verborgen zolang het echte getal lager is."
+
+#: includes/class-settings.php:180
+msgid "Shopping carts"
+msgstr "Winkelwagens"
+
+#: includes/class-settings.php:180
+msgid "Show in how many carts the product is"
+msgstr "Tonen in hoeveel winkelwagens het product zit"
+
+#: includes/class-settings.php:183
+msgid "Count carts changed within"
+msgstr "Winkelwagens tellen die zijn gewijzigd binnen"
+
+#: includes/class-settings.php:185
+msgid "1 hour"
+msgstr "1 uur"
+
+#: includes/class-settings.php:186
+msgid "6 hours"
+msgstr "6 uur"
+
+#: includes/class-settings.php:188
+msgid "48 hours"
+msgstr "48 uur"
+
+#: includes/class-settings.php:191
+msgid "Show carts from"
+msgstr "Winkelwagens tonen vanaf"
+
+#: includes/class-settings.php:192
+msgid "Low stock"
+msgstr "Lage voorraad"
+
+#: includes/class-settings.php:192
+msgid ""
+"Show the units left when stock is at or below the low stock threshold. "
+"WooCommerce can already print the stock level (Products > Inventory); do not "
+"show it twice."
+msgstr ""
+"Toont hoeveel stuks er nog zijn als de voorraad op of onder de lage voorraad "
+"drempelwaarde ligt. WooCommerce kan het voorraadniveau al afdrukken "
+"(Producten > Voorraad); het wordt niet dubbel getoond."
+
+#: includes/class-settings.php:193
+msgid "Product page"
+msgstr "Productpagina"
+
+#: includes/class-settings.php:193
+msgid ""
+"Add the figures to the product summary, next to the add to cart form. Turn "
+"off to place them with the block or the [megv_social_proof] shortcode."
+msgstr ""
+"De cijfers toevoegen aan de productsamenvatting, naast het formulier In "
+"winkelwagen. Uitschakelen om ze te plaatsen met het blok of de shortcode "
+"[megv_social_proof]."
+
+#: includes/class-settings.php:194
+msgid "Product lists"
+msgstr "Productlijsten"
+
+#: includes/class-settings.php:194
+msgid "Also show the figures in shop and category lists"
+msgstr "De cijfers ook tonen in winkel- en categorielijsten"
+
+#: includes/class-settings.php:195
+msgid "Store-wide counter"
+msgstr "Teller voor de hele winkel"
+
+#: includes/class-settings.php:195
+msgid ""
+"Count visitors on all pages for the [megv_store_visitors] and "
+"[megv_total_visits] shortcodes. Adds one small request to every page view."
+msgstr ""
+"Bezoekers op alle pagina's tellen voor de shortcodes [megv_store_visitors] en"
+" [megv_total_visits]. Voegt bij elke paginaweergave één kleine aanvraag toe."
+
+#: includes/class-settings.php:199
+msgid "Starting value carried over from a previous counter"
+msgstr "Startwaarde overgenomen van een eerdere teller"
+
+#. translators: %s: number of visits.
+#: includes/class-settings.php:202
+#, php-format
+msgid ""
+"Added to the visit total of [megv_total_visits] only, never to recent "
+"visitors, sales or carts. Leave at 0 if you had no counter before. Visits "
+"counted by this plugin so far: %s."
+msgstr ""
+"Wordt alleen opgeteld bij het bezoekentotaal van [megv_total_visits], nooit "
+"bij recente bezoekers, verkopen of winkelwagens. Laat op 0 staan als u eerder"
+" geen teller had. Door deze plugin tot nu toe geteld aantal bezoeken: %s."
+
+#: includes/class-settings.php:213
+msgid "Uninstall"
+msgstr "Verwijderen"
+
+#: includes/class-settings.php:213
+msgid "Delete the settings and the visit total when the plugin is deleted"
+msgstr ""
+"De instellingen en het bezoekentotaal verwijderen wanneer de plugin wordt "
+"verwijderd"
+
+#. translators: %s: name of the setting.
+#: includes/class-settings.php:303
+#, php-format
+msgid "\"%s\" was not saved: enter a whole number inside the allowed range."
+msgstr ""
+"\"%s\" is niet opgeslagen: voer een geheel getal binnen het toegestane bereik"
+" in."
+
+#: includes/class-settings.php:324
+msgid "Settings"
+msgstr "Instellingen"
+
+#: includes/class-settings.php:343
+msgid ""
+"To show how many visitors looked at a product, the shop turns the network "
+"address and browser name into a one-way code with a key that changes every "
+"day. The address itself is not stored and nothing is saved in your browser "
+"for this. Visitor codes are removed within about two hours. When you change "
+"your shopping cart, a random number kept in your cart session is used to "
+"count carts; it is removed from the counting table within about two days "
+"after the last change."
+msgstr ""
+"Om te tonen hoeveel bezoekers een product hebben bekeken, zet de winkel het "
+"netwerkadres en de browsernaam om in een code die niet terug te herleiden is,"
+" met een sleutel die elke dag verandert. Het adres zelf wordt niet opgeslagen"
+" en hiervoor wordt niets in uw browser bewaard. Bezoekerscodes worden binnen "
+"ongeveer twee uur verwijderd. Bij het wijzigen van uw winkelwagen wordt voor "
+"het tellen een willekeurig getal gebruikt dat in de winkelwagensessie is "
+"bewaard; het wordt ongeveer twee dagen na de laatste wijziging uit de "
+"telltabel verwijderd."
+
+#: meg-visitor-counter.php:128
+msgid ""
+"MEG Live Visitor Counter for WooCommerce needs WooCommerce to be installed "
+"and active."
+msgstr ""
+"MEG Live Visitor Counter for WooCommerce vereist dat WooCommerce is "
+"geïnstalleerd en actief is."
+
+#: blocks/indicators/editor.js:19
+msgid "Product ID"
+msgstr "Product-ID"
+
+#: blocks/indicators/editor.js:20
+msgid "Leave at 0 to use the product of the page."
+msgstr "Laat op 0 staan om het product van de pagina te gebruiken."
+
+#: blocks/indicators/editor.js:33
+msgid ""
+"Live product figures appear here on the shop when the real numbers reach your"
+" thresholds."
+msgstr ""
+"Live productcijfers verschijnen hier in de winkel zodra de echte aantallen uw"
+" drempels bereiken."
+
+#: blocks/indicators/block.json
+msgctxt "block title"
+msgid "Live product figures"
+msgstr "Live productcijfers"
+
+#: blocks/indicators/block.json
+msgctxt "block description"
+msgid ""
+"Real recent visitors, units sold and shopping carts of a product. Shows "
+"nothing below the thresholds."
+msgstr ""
+"Echte recente bezoekers, verkochte stuks en winkelwagens van een product. "
+"Toont niets onder de drempels."

@@ -1,0 +1,4 @@
+*** MEG Live Visitor Counter for WooCommerce Changelog ***
+
+2026-12-27 - version 1.0.0
+* New - First release.
